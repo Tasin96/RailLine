@@ -85,20 +85,6 @@ An intercity rail e-ticketing web application built with Next.js (App Router), T
 | `npm run test:e2e` | Run Playwright end-to-end and accessibility tests |
 | `npm run db:seed` | Initialize and seed the local SQLite database |
 
-## Seeded Demo Data
-
-When initialized, `src/db/seed.ts` populates 12 stations, 10 seat classes, 7 trains (`SUBORNO EXPRESS` 701/702, `SONAR BANGLA EXPRESS` 787, `PARABAT EXPRESS` 717, `SILKCITY EXPRESS` 753, `COXS BAZAR EXPRESS` 813, `INTERNATIONAL EXPRESS` 801), and rolling trip instances:
-
-- **Demo Accounts** (password: `DemoPass#2026`):
-  - `01700000001` — Amina Rahman
-  - `01700000002` — Tariq Hasan
-- **Sample Online PNRs** (owned by `01700000001`):
-  - `RL900101` — Upcoming issued online ticket (eligible for online refund)
-  - `RL900102` — Upcoming counter-printed ticket (blocked from online refund)
-  - `RL900103` — Past journey ticket
-- **Sample Counter Ticket**:
-  - `CT800501` — `SUBORNO EXPRESS` (`702`), Dhaka to Chattogram (`S_CHAIR`)
-
 ## Project Structure
 
 ```text
